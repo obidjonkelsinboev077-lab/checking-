@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Writing Checker - AI Feedback System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 IELTS Writing Task Checker</h1>
+            <p>Get AI-powered feedback like a real IELTS examiner</p>
+        </header>
+
+        <div class="task-selector">
+            <button class="task-btn active" data-task="1">📊 Task 1 (Chart/Graph/Letter)</button>
+            <button class="task-btn" data-task="2">📝 Task 2 (Essay)</button>
+        </div>
+
+        <div class="main-grid">
+            <!-- Left Panel - Input -->
+            <div class="input-panel">
+                <div class="input-group">
+                    <label>📌 Your Task Question:</label>
+                    <textarea id="taskQuestion" rows="3" placeholder="Paste the IELTS task question here..."></textarea>
+                </div>
+
+                <div class="input-group">
+                    <label>✍️ Your Writing:</label>
+                    <textarea id="userWriting" rows="10" placeholder="Write or paste your answer here..."></textarea>
+                </div>
+
+                <button id="checkButton" class="check-btn">🚀 Get AI Feedback</button>
+                <div id="loading" class="loading hidden">🔄 Analyzing with AI...</div>
+            </div>
+
+            <!-- Right Panel - Output -->
+            <div class="output-panel">
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="feedback">💬 Feedback</button>
+                    <button class="tab-btn" data-tab="scores">⭐ Band Scores</button>
+                    <button class="tab-btn" data-tab="corrections">🔧 Corrections</button>
+                    <button class="tab-btn" data-tab="tips">💡 Tips</button>
+                </div>
+
+                <div id="feedback" class="tab-content active">
+                    <div class="output-area">
+                        <p class="placeholder">Your detailed feedback will appear here...</p>
+                    </div>
+                </div>
+
+                <div id="scores" class="tab-content">
+                    <div class="output-area">
+                        <div class="score-grid"></div>
+                    </div>
+                </div>
+
+                <div id="corrections" class="tab-content">
+                    <div class="output-area"></div>
+                </div>
+
+                <div id="tips" class="tab-content">
+                    <div class="output-area"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
